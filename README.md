@@ -1,4 +1,4 @@
-# Python Dice Gambling Simulation Game
+# Dice  Game
 
 ## 骰子遊戲介紹
 
